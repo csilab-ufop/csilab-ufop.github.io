@@ -2,7 +2,7 @@
 title: "CSILab presenta 13 trabajos científicos en BRACIS 2026"
 date: "2026-11-13"
 category: "conference"
-featured: true
+featured: false
 event: "BRACIS 2026"
 location: "Cuiabá"
 highlight: "13 artículos presentados"
