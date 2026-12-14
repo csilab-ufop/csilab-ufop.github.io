@@ -7,7 +7,7 @@ event: "Shared Task on Automatic Speech Recognition (ASR) and Language Resources
 location: "Arequipa - Peru"
 highlight: "1º Posto · Task 3: learning resources for Quechua"
 link: "https://elwin.huamanquispe.com/post/2026-simbig-shared-task-results/"
-summary: "Il dottorando Pierr Daniel Chino Lurita, del CSILab, è stato il \\*\\*vincitore\\*\\* della sezione \"Risorse didattiche condivise\" sul riconoscimento vocale per le lingue indigene con il sistema Wasi-y-kuna-pi, finalizzato all'insegnamento della morfologia del quechua a Puno."
+summary: "Il dottorando Pierr Daniel Chino Lurita, del CSILab, è stato il **vincitore** della sezione \"Risorse didattiche condivise\" sul riconoscimento vocale per le lingue indigene con il sistema Wasi-y-kuna-pi, finalizzato all'insegnamento della morfologia del quechua a Puno."
 ---
 
 Il dottorando Pierr Daniel Chino Lurita, del **CSILab (Università Federale di Ouro Preto – UFOP),** ha conquistato il **1° posto nella Task 3** della _Shared Task on Automatic Speech Recognition (ASR) and Language Resources for Indigenous Languages of South America_, tenutasi nell'ambito del simposio internazionale **SIMBig 2026** ad Arequipa, in Perù. La competizione ha riunito 35 team provenienti da 14 paesi con l'obiettivo di promuovere le tecnologie vocali e gli strumenti linguistici aperti per le lingue indigene sudamericane.

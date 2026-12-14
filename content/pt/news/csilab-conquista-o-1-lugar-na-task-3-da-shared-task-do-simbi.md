@@ -7,7 +7,7 @@ event: "Shared Task on Automatic Speech Recognition (ASR) and Language Resources
 location: "Arequipa - Peru"
 highlight: "1º Lugar · Task 3: learning resources for Quechua"
 link: "https://elwin.huamanquispe.com/post/2026-simbig-shared-task-results/"
-summary: "`O aluno de doutorado Pierr Daniel Chino Lurita, do CSILab, foi o **vencedor** da trilha de recursos educacionais da Shared Task sobre Reconhecimento de Fala para Línguas Indígenas com o sistema Wasi-y-kuna-pi, voltado ao ensino morfológico do Quéchua de Puno.`"
+summary: "O aluno de doutorado Pierr Daniel Chino Lurita, do CSILab, foi o **vencedor** da trilha de recursos educacionais da Shared Task sobre Reconhecimento de Fala para Línguas Indígenas com o sistema Wasi-y-kuna-pi, voltado ao ensino morfológico do Quéchua de Puno.\\`"
 ---
 
 **O aluno de doutorado Pierr Daniel Chino Lurita, do CSILab (Universidade Federal de Ouro Preto),** conquistou o **1º lugar na Task 3** da _Shared Task on Automatic Speech Recognition (ASR) and Language Resources for Indigenous Languages of South America_, realizada durante o simpósio **SIMBig 2026**, em Arequipa, no Peru.
