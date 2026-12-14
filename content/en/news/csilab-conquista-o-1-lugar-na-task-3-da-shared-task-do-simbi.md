@@ -15,3 +15,5 @@ summary: "PhD student Pierr Daniel Chino Lurita from the CSILab **won** the educ
 **Wasi-y-kuna-pi** is a morphological reader that enables learners and speakers of **Puno Quechua** to hear and visualize how words are structured suffix by suffix, bridging community-collected speech datasets with practical language education.
 
 **Publication:** The winning paper will be published in Springer’s **Communications in Computer and Information Science (CCIS)** series and featured in the organizers' overview paper.
+
+Official results:  [SIMBig 2026 Shared Task Results](https://elwin.huamanquispe.com/post/2026-simbig-shared-task-results/)

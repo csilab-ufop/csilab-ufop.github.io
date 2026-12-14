@@ -15,3 +15,5 @@ summary: "El estudiante de doctorado Pierr Daniel Chino Lurita, del CSILab, fue 
 **Wasi-y-kuna-pi** funciona como un lector morfológico hablado que permite a estudiantes y hablantes de **Quechua de Puno** escuchar y comprender cómo se estructura cada palabra, sufijo por sufijo, conectando corpus comunitarios de voz con herramientas reales de aprendizaje.
 
 **Publicación:** Como resultado del premio, el artículo técnico será publicado en la prestigiosa serie **Communications in Computer and Information Science (CCIS) de Springer**, además de formar parte del artículo de síntesis (_overview paper_) de los organizadores del evento.
+
+Resultados oficiales: [SIMBig 2026 Shared Task Results](https://elwin.huamanquispe.com/post/2026-simbig-shared-task-results/)
