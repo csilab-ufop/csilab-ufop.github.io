@@ -146,19 +146,23 @@ phd_students:
     - name: "Andressa Oliveira Souza"
       since: 2023
       lattes: "7110338258727215"
-    - name: "Glauber Soares dos Santos"
-      since: 2026
-      lattes: "3017858960714380"
-      photo: "/images/team/glauber.webp"
-    - name: "Leonardo Macedo Freire"
-      since: 2025
-      lattes: "1503796256134642"
+    - name: "Pierr Daniel Chino Lurita"
+      since: 2023
+      lattes: "4350923015278731"
+      photo: "/images/team/pierr.webp"
     - name: "Roger Corneille Ndjeumou Ngassi"
       since: 2024
       lattes: "3456825411540893"
       photo: "/images/team/corneille.webp"
+    - name: "Leonardo Macedo Freire"
+      since: 2025
+      lattes: "1503796256134642"
+    - name: "Glauber Soares dos Santos"
+      since: 2026
+      lattes: "3017858960714380"
+      photo: "/images/team/glauber.webp"
     - name: "Augusto Ferreira Guilarducci"
-      since: 2024
+      since: 2026
       lattes: "9823635539204337"
       photo: "/images/team/augusto.webp"
     - name: "Sammuel Ramos da Silva"
