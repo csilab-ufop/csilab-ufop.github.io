@@ -4,6 +4,8 @@ date: "2026-10-19"
 category: "project"
 featured: false
 link: "https://ufop.br/noticias/pesquisa-e-inovacao/departamento-de-computacao-da-ufop-tem-seis-projetos-aprovados-na"
+image: "/images/news/equipe-csi-lab-projetos-fapemig-2026.webp"
+image_alt: "I membri del CSI Lab posano insieme in una sala del laboratorio."
 summary: "Le ricerche studieranno come rendere più efficiente l’IA per il portoghese brasiliano, comprendere i comportamenti a rischio sui social media e migliorare le previsioni in sistemi interconnessi."
 ---
 
