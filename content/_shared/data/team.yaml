@@ -255,6 +255,12 @@ undergrads:
     - name: "Guilherme Augusto Figueiredo Gonçalves"
       since: 2026
       photo: "/images/team/guilhermefigueiredo.webp"
+    - name: "Ana Paula dos Santos Tadim"
+      since: 2027
+    - name: "Pedro Henrique Menezes Féo de Castro"
+      since: 2027
+    - name: "Hannah Montenegro Neves da Rocha"
+      since: 2027
 alumni_grad:
   members:
     - "Rafael Francisco de Oliveira"
