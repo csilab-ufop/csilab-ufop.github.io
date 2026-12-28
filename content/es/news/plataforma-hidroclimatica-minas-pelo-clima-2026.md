@@ -10,5 +10,3 @@ summary: "El proyecto desarrollará una plataforma de inteligencia hidroclimáti
 ---
 
 Coordinada por Vander Luis de Souza Freitas, la propuesta plantea una plataforma multiagente: varios componentes de IA colaborarán en la interpretación de información hidroclimática. La convocatoria FAPEMIG 05/2026, Minas pelo Clima, seleccionó la propuesta con R$ 977.901,12 de financiación aprobada, según la UFOP.
-
-La plataforma es un resultado previsto del proyecto, no un servicio ya operativo.

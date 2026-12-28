@@ -12,4 +12,4 @@ summary: "The CSILab student gave an oral presentation on epidemiological foreca
 
 In the oral presentation of [*How Effective Are Time Series Foundation Models for Epidemiological Data Analysis?*](https://doi.org/10.1109/BHI67747.2025.11269524), Lucas discussed when time-series foundation models help forecast epidemiological data compared with statistical methods. The study informs model choice for public health surveillance research.
 
-The lab also reported his recognition as an **NSF-EMBS-Google Sponsored Young Professional NextGen Scholar**. See [CSILab’s post](https://www.instagram.com/p/DRPyhJiEW7X/?img_index=1) and the [IEEE BHI 2025 website](https://bhi.embs.org/2025/).
+Lucas was also recognized as an **NSF-EMBS-Google Sponsored Young Professional NextGen Scholar**. See [CSILab’s post](https://www.instagram.com/p/DRPyhJiEW7X/?img_index=1) and the [IEEE BHI 2025 website](https://bhi.embs.org/2025/).
