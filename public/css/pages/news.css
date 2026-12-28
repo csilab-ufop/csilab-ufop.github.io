@@ -115,6 +115,7 @@ html.no-js .page-noticias .nw-copy { display: none; }
 
 /* --- 01 featured story --------------------------------------------------- */
 .page-noticias .nw-lead__eyebrow { margin-block-end: clamp(18px, 2.2vw, 26px); }
+.page-noticias .nw-feature + .nw-feature { margin-block-start: clamp(16px, 2.6vw, 32px); }
 
 .page-noticias .nw-feature {
   --pad: clamp(20px, 3.6vw, 52px);

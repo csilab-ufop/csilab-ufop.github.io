@@ -4,7 +4,7 @@
       #sobre         01 about: text + features, figure plate (team photo, "16+" badge, event photos)
       #pesquisa      02 research areas (data.areas), each cell links to its row on the research page
       (publications) 03 latest + most cited papers (data.pubs)
-      #noticias      04 featured story + two more (data.featured_news, data.news)
+      #noticias      04 featured story + two more (data.featured_news, data.home_other_news)
       #consultorias  05 R&D partners (data.projects.items)
       join band      call to action → contact page
     Legacy anchors whose content moved (#destaque, #faq) are redirected by the head_early script. -#}
@@ -278,8 +278,7 @@
 
 {#- ── #noticias · 04 ──────────────────────────────────────────────────────── -#}
 {%- set featured = data.featured_news -%}
-{%- set more_news = [] -%}
-{%- for n in (data.news or []) %}{% if (not featured or n.slug != featured.slug) and more_news.length < 2 %}{% set _ = more_news.push(n) %}{% endif %}{% endfor %}
+{%- set more_news = data.home_other_news or [] -%}
 <section class="section section--alt home-sec home-news" id="noticias" aria-labelledby="noticias-title" data-home-lazy>
   <div class="container">
     {{ section_head(4, page.news_label, page.news_title, page.news_sub, id="noticias-title") }}
