@@ -5,6 +5,8 @@ category: "award"
 featured: false
 event: "CTIC · CSBC 2026"
 link: "https://tildiar.dcc.ufmg.br/inct-tildiar-conquista-quatro-premios-no-csbc-2026/?utm_source=chatgpt.com"
+image: "/images/news/premio-ctic-csbc-2026.webp"
+image_alt: "Undergraduate Research Competition awards ceremony at CSBC 2026."
 summary: "The UFSJ study, conducted in collaboration with the CSI Lab, analyzed 1,068 videos about Jogo do Tigrinho and found that promotional narratives predominated in the sample."
 ---
 
@@ -13,3 +15,5 @@ UFSJ undergraduate researchers Gabriel Prenassi and Ana Cláudia Machado worked 
 The transcripts showed that promotional videos used promises of winnings and betting strategies, while critical videos used more varied language and discussed risks and financial losses. The study documents how gambling was presented, not whether viewers went on to gamble.
 
 See the [paper](https://doi.org/10.5753/reic.2026.8462) and [INCT TILDIAR’s award coverage](https://tildiar.dcc.ufmg.br/inct-tildiar-conquista-quatro-premios-no-csbc-2026/?utm_source=chatgpt.com), which includes a photo of the ceremony.
+
+*Photo: personal archive, via INCT TILDIAR.*
