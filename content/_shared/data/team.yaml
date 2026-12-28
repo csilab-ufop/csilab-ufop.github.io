@@ -20,6 +20,8 @@ coordinators:
       scholar_id: "20pViLEAAAAJ"
       photo: "/images/team/citations-2.webp"
       tags:
+        - "artificial_intelligence"
+        - "nlp"
         - "computer_vision"
         - "biometrics"
         - "pattern_recognition"
