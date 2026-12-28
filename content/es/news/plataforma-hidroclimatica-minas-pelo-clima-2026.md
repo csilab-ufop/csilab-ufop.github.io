@@ -2,7 +2,7 @@
 title: "Minas pelo Clima selecciona la plataforma hidroclimática del CSI Lab"
 date: "2026-11-16"
 category: "project"
-featured: false
+featured: true
 link: "https://ufop.br/noticias/pesquisa-e-inovacao/projetos-do-csi-lab-somam-mais-de-r-2-milhoes-em-recursos-para-pesquisa"
 image: "/images/team/citations-3.webp"
 image_alt: "Retrato de Vander Luis de Souza Freitas"
