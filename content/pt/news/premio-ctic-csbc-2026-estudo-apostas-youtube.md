@@ -5,8 +5,8 @@ category: "award"
 featured: false
 event: "CTIC · CSBC 2026"
 link: "https://tildiar.dcc.ufmg.br/inct-tildiar-conquista-quatro-premios-no-csbc-2026/?utm_source=chatgpt.com"
-image: "/images/news/premio-ctic-csbc-2026.webp"
-image_alt: "Entrega dos prêmios de Iniciação Científica no CSBC 2026."
+image: "/images/news/carlos-ferreira-colaborador-ctic-2026.webp"
+image_alt: "Carlos Henrique Gomes Ferreira, colaborador do estudo, com o certificado do Prêmio SOL de Reprodutibilidade."
 summary: "Pesquisa da UFSJ com colaboração do CSI Lab analisou 1.068 vídeos sobre o Jogo do Tigrinho e identificou o predomínio de narrativas promocionais na amostra."
 ---
 
@@ -16,4 +16,4 @@ Ao analisar as transcrições, a equipe observou que os vídeos promocionais rec
 
 Veja o [artigo](https://doi.org/10.5753/reic.2026.8462) e o [registro da premiação no INCT TILDIAR](https://tildiar.dcc.ufmg.br/inct-tildiar-conquista-quatro-premios-no-csbc-2026/?utm_source=chatgpt.com), que inclui a foto da cerimônia.
 
-*Foto: Arquivo Pessoal, via INCT TILDIAR.*
+*Na foto: Prof. Carlos Henrique Gomes Ferreira, colaborador do estudo, com o certificado do Prêmio SOL de Reprodutibilidade, uma premiação distinta do CTIC.*

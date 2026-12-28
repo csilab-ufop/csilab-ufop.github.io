@@ -5,8 +5,8 @@ category: "award"
 featured: false
 event: "CTIC · CSBC 2026"
 link: "https://tildiar.dcc.ufmg.br/inct-tildiar-conquista-quatro-premios-no-csbc-2026/?utm_source=chatgpt.com"
-image: "/images/news/premio-ctic-csbc-2026.webp"
-image_alt: "Undergraduate Research Competition awards ceremony at CSBC 2026."
+image: "/images/news/carlos-ferreira-colaborador-ctic-2026.webp"
+image_alt: "Carlos Henrique Gomes Ferreira, a collaborator on the study, holding his SOL Reproducibility Award certificate."
 summary: "The UFSJ study, conducted in collaboration with the CSI Lab, analyzed 1,068 videos about Jogo do Tigrinho and found that promotional narratives predominated in the sample."
 ---
 
@@ -16,4 +16,4 @@ The transcripts showed that promotional videos used promises of winnings and bet
 
 See the [paper](https://doi.org/10.5753/reic.2026.8462) and [INCT TILDIAR’s award coverage](https://tildiar.dcc.ufmg.br/inct-tildiar-conquista-quatro-premios-no-csbc-2026/?utm_source=chatgpt.com), which includes a photo of the ceremony.
 
-*Photo: personal archive, via INCT TILDIAR.*
+*Pictured: Prof. Carlos Henrique Gomes Ferreira, a collaborator on the study, with the SOL Reproducibility Award certificate, separate from the CTIC award.*
