@@ -9,4 +9,4 @@ image_alt: "Retrato de Vander Luis de Souza Freitas"
 summary: "O projeto vai desenvolver uma plataforma de inteligência hidroclimática para Minas Gerais, com o objetivo de apoiar a análise de riscos ligados à água e ao clima."
 ---
 
-Coordenado por Vander Luis de Souza Freitas, o projeto propõe uma plataforma multiagente: componentes de inteligência artificial trabalharão em conjunto para apoiar a interpretação de informações hidroclimáticas. A proposta foi selecionada na Chamada FAPEMIG nº 05/2026, Minas pelo Clima, com R$ 977.901,12 em recursos aprovados, segundo a UFOP.
+Coordenado pelo Professor Vander Luis de Souza Freitas, o projeto propõe uma plataforma multiagente: componentes de inteligência artificial trabalharão em conjunto para apoiar a interpretação de informações hidroclimáticas. A proposta foi selecionada na Chamada FAPEMIG nº 05/2026, Minas pelo Clima, com R$ 977.901,12 em recursos aprovados, segundo a UFOP.

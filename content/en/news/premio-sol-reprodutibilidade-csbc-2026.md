@@ -1,5 +1,5 @@
 ---
-title: "Social-media study led by Carlos Henrique Ferreira wins the SOL reproducibility award"
+title: "Social-media study led by Professor Carlos Henrique Ferreira wins the SOL reproducibility award"
 date: "2026-07-29"
 category: "award"
 featured: false

@@ -1,12 +1,12 @@
 ---
-title: "Rodrigo Silva’s project receives a favorable preliminary result in the CNPq Universal call"
+title: "Professor Rodrigo Silva’s project receives a favorable preliminary result in the CNPq Universal call"
 date: "2026-12-26"
 category: "project"
 featured: true
 link: "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-06-2026/ResultadoPreliminarFaixaBChamada62026Universal.pdf#page=10"
 image: "/images/team/citations-5.webp"
 image_alt: "Portrait of Rodrigo César Pedrosa Silva"
-summary: "When is it worth training an AI model together without bringing the data into one place? A CSI Lab project led by Rodrigo César Pedrosa Silva will investigate that question."
+summary: "When is it worth training an AI model together without bringing the data into one place? A CSI Lab project led by Professor Rodrigo César Pedrosa Silva will investigate that question."
 ---
 
 In federated learning, institutions keep their data locally and collaborate on training. The project examines when forming a federation offers advantages, with the aim of helping organizations decide when to collaborate without directly sharing their data.

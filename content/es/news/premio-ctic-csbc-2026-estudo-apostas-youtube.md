@@ -10,10 +10,10 @@ image_alt: "Carlos Henrique Gomes Ferreira, colaborador del estudio, con el cert
 summary: "La investigación de la UFSJ, en colaboración con el CSI Lab, analizó 1.068 vídeos sobre Jogo do Tigrinho y halló un predominio de narrativas promocionales en la muestra."
 ---
 
-Gabriel Prenassi y Ana Cláudia Machado, estudiantes de la UFSJ, realizaron la investigación bajo la dirección de Leonardo Rocha (UFSJ) y con la colaboración de Carlos Henrique Gomes Ferreira (CSI Lab/UFOP). El estudio obtuvo el tercer puesto en el Concurso de Trabajos de Iniciación Científica (CTIC) del CSBC 2026, celebrado en Gramado, Brasil.
+Gabriel Prenassi y Ana Cláudia Machado, estudiantes de la UFSJ, realizaron la investigación bajo la dirección de Leonardo Rocha (UFSJ) y con la colaboración del profesor Carlos Henrique Gomes Ferreira (CSI Lab/UFOP). El estudio obtuvo el tercer puesto en el Concurso de Trabajos de Iniciación Científica (CTIC) del CSBC 2026, celebrado en Gramado, Brasil.
 
-Las transcripciones mostraron que los vídeos promocionales recurrían a promesas de ganancias y estrategias de apuestas. Los vídeos críticos empleaban un vocabulario más variado y hablaban de riesgos y pérdidas económicas. El estudio documenta cómo se presenta el juego, no si los espectadores empezaron a apostar.
+Las transcripciones mostraron que los vídeos promocionales recurrían a promesas de ganancias y estrategias de apuestas. Los vídeos críticos empleaban un vocabulario más variado y hablaban de riesgos y pérdidas económicas.
 
 Consulta el [artículo](https://doi.org/10.5753/reic.2026.8462) y la [cobertura de la premiación del INCT TILDIAR](https://tildiar.dcc.ufmg.br/inct-tildiar-conquista-quatro-premios-no-csbc-2026/?utm_source=chatgpt.com), que incluye una foto de la ceremonia.
 
-*En la foto: el profesor Carlos Henrique Gomes Ferreira, colaborador del estudio, con el certificado del Premio SOL de Reproducibilidad, distinto del premio del CTIC.*
+*En la foto: el profesor Carlos Henrique Gomes Ferreira, colaborador del estudio, con el certificado del Premio SOL de Reproducibilidad.*

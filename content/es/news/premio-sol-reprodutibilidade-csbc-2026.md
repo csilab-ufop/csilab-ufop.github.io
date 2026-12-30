@@ -1,5 +1,5 @@
 ---
-title: "Un estudio liderado por Carlos Henrique Ferreira gana el Premio SOL de Reproducibilidad"
+title: "Un estudio liderado por el profesor Carlos Henrique Ferreira gana el Premio SOL de Reproducibilidad"
 date: "2026-07-29"
 category: "award"
 featured: false
