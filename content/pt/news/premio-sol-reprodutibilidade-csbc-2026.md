@@ -1,5 +1,5 @@
 ---
-title: "Pesquisa sobre redes sociais liderada por Carlos Henrique Ferreira vence o Prêmio SOL"
+title: "Pesquisa sobre redes sociais liderada pelo Professor Carlos Henrique Ferreira vence o Prêmio SOL"
 date: "2026-07-29"
 category: "award"
 featured: false

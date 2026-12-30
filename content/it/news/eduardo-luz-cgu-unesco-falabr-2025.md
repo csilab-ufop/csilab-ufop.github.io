@@ -1,5 +1,5 @@
 ---
-title: "Eduardo Luz sviluppa modelli di IA per la piattaforma brasiliana Fala.BR"
+title: "Il professor Eduardo Luz sviluppa modelli di IA per la piattaforma brasiliana Fala.BR"
 date: "2025-03-27"
 category: "project"
 featured: false
@@ -10,6 +10,6 @@ image_alt: "Ritratto di Eduardo Luz, docente del Dipartimento di informatica del
 summary: "In un lavoro per la CGU nell’ambito di un accordo con l’UNESCO, il docente del CSILab ha sviluppato modelli linguistici per classificare le richieste di accesso alle informazioni."
 ---
 
-La Controladoria-Geral da União (CGU) del Brasile ha selezionato **Eduardo José da Silva Luz**, docente del Dipartimento di informatica della UFOP e membro del CSILab, per sviluppare una soluzione di intelligenza artificiale per **Fala.BR**. L’incarico rientrava in un accordo di cooperazione tra la CGU e l’UNESCO.
+La Controladoria-Geral da União (CGU) del Brasile ha selezionato il **professor Eduardo José da Silva Luz**, docente del Dipartimento di informatica della UFOP e membro del CSILab, per sviluppare una soluzione di intelligenza artificiale per **Fala.BR**. L’incarico rientrava in un accordo di cooperazione tra la CGU e l’UNESCO.
 
 Il lavoro ha utilizzato modelli linguistici preaddestrati per classificare il testo delle richieste. L’obiettivo è collegare ogni richiesta alle interpretazioni consolidate più pertinenti della **legge brasiliana sull’accesso alle informazioni**, rendendo più rapida e coerente la revisione iniziale.

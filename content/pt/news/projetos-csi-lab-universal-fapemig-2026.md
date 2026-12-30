@@ -11,6 +11,6 @@ summary: "As pesquisas vão estudar como tornar a IA em português mais eficient
 
 Na Chamada FAPEMIG nº 01/2026, o Departamento de Computação da UFOP coordenou **seis das 14 propostas de Computação aprovadas na Categoria A em Minas Gerais**. [Três são vinculadas ao CSI Lab](https://ufop.br/noticias/pesquisa-e-inovacao/projetos-do-csi-lab-somam-mais-de-r-2-milhoes-em-recursos-para-pesquisa).
 
-- **Eduardo Luz:** investigar modelos compactos de linguagem para o português brasileiro, com arquiteturas sequenciais eficientes e conhecimento de diferentes registros linguísticos.
-- **Carlos Henrique Gomes Ferreira:** modelar e caracterizar comportamentos de risco associados a transtornos do controle de impulsos nas mídias sociais.
-- **Vander Freitas:** testar como simplificar e reorganizar grafos pode melhorar a previsão de séries temporais com redes neurais, sem perder conexões úteis.
+- **Professor Eduardo Luz:** investigar modelos compactos de linguagem para o português brasileiro, com arquiteturas sequenciais eficientes e conhecimento de diferentes registros linguísticos.
+- **Professor Carlos Henrique Gomes Ferreira:** modelar e caracterizar comportamentos de risco associados a transtornos do controle de impulsos nas mídias sociais.
+- **Professor Vander Freitas:** testar como simplificar e reorganizar grafos pode melhorar a previsão de séries temporais com redes neurais, sem perder conexões úteis.

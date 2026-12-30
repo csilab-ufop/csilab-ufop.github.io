@@ -1,12 +1,12 @@
 ---
-title: "El proyecto de Rodrigo Silva obtiene un resultado preliminar favorable en la convocatoria Universal del CNPq"
+title: "El proyecto del profesor Rodrigo Silva obtiene un resultado preliminar favorable en la convocatoria Universal del CNPq"
 date: "2026-12-26"
 category: "project"
 featured: true
 link: "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-06-2026/ResultadoPreliminarFaixaBChamada62026Universal.pdf#page=10"
 image: "/images/team/citations-5.webp"
 image_alt: "Retrato de Rodrigo César Pedrosa Silva"
-summary: "¿Cuándo vale la pena entrenar un modelo de IA en conjunto sin reunir los datos en un solo lugar? Un proyecto del CSI Lab, dirigido por Rodrigo César Pedrosa Silva, investigará esa pregunta."
+summary: "¿Cuándo vale la pena entrenar un modelo de IA en conjunto sin reunir los datos en un solo lugar? Un proyecto del CSI Lab, dirigido por el profesor Rodrigo César Pedrosa Silva, investigará esa pregunta."
 ---
 
 En el aprendizaje federado, cada institución mantiene sus datos localmente y colabora en el entrenamiento. El proyecto estudia cuándo formar una federación aporta ventajas y busca orientar a organizaciones que necesitan colaborar sin compartir directamente sus datos.
