@@ -6,5 +6,5 @@ featured: false
 event: "IX Regional School of Computing Applied to Health"
 image: "/images/evento-2024-660.webp"
 image_alt: "Three people pose with the Best Paper certificate from the IX Regional School of Computing Applied to Health."
-summary: "IX Regional School of Computing Applied to Health — best paper award given to a work advised by Professor Eduardo Luz."
+summary: "The paper by Professor Ederson Naves Fernandes Gonçalves Júnior, supervised by Professor Pedro Henrique Lopes Silva, won the Best Paper Award at the IX Regional School of Computing Applied to Health."
 ---
